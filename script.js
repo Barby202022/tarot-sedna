@@ -52,6 +52,23 @@
     document.getElementById("testimonios").hidden = false;
   }
 
+  // Galería de tiradas (solo si hay fotos en config.js)
+  var tiradas = cfg.tiradas || [];
+  if (tiradas.length) {
+    var gal = document.getElementById("gallery");
+    tiradas.forEach(function (t) {
+      var fig = document.createElement("figure");
+      var im = document.createElement("img");
+      im.src = t.src;
+      im.alt = t.alt || "Tirada de tarot";
+      im.loading = "lazy";
+      im.onerror = function () { fig.remove(); };
+      fig.appendChild(im);
+      gal.appendChild(fig);
+    });
+    document.getElementById("tiradas").hidden = false;
+  }
+
   // Copiar alias
   var btn = document.getElementById("copy-alias");
   var status = document.getElementById("copy-status");
