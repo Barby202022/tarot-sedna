@@ -24,6 +24,11 @@ window.SEDNA = {
     pregunta3: "https://mpago.la/1xJB3at"   // 3 preguntas             — $12.000
   },
 
+  // Fotos de tus tiradas. Subí las imágenes al repositorio y listalas acá.
+  // Si queda vacío, la sección no se muestra.
+  // Ejemplo: { src: "tirada1.jpg", alt: "Tirada de cruz celta" }
+  tiradas: [],
+
   // Testimonios reales, con permiso de la persona.
   // Si queda vacío, la sección no se muestra.
   // Ejemplo: { texto: "…", autor: "Nombre o inicial" }
