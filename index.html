@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tarot Sedna | Lecturas de tarot online</title>
   <meta name="description" content="Lecturas de tarot intuitivas y personalizadas online para amor, claridad y transformación. Pagás con Mercado Pago y recibís fotos de la tirada y audios explicando cada carta.">
-  <meta name="theme-color" content="#0b1623">
+  <meta name="theme-color" content="#1b0b11">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_AR">
   <meta property="og:site_name" content="Tarot Sedna">
   <meta property="og:title" content="Tarot Sedna | El tarot como espejo de tu alma">
   <meta property="og:description" content="Lecturas de tarot online para amor, claridad y transformación. Fotos de la tirada y audios personalizados.">
-  <meta property="og:image" content="og.png">
+  <meta property="og:image" content="https://barby202022.github.io/tarot-sedna/og.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1623'/%3E%3Ccircle cx='32' cy='32' r='8' fill='none' stroke='%23ef6a5f' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23e9e4d8' stroke-width='2' opacity='.7'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23e9e4d8' stroke-width='2' opacity='.35'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b0b11'/%3E%3Ccircle cx='32' cy='32' r='8' fill='none' stroke='%23d9a84f' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23f1e4c8' stroke-width='2' opacity='.7'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23f1e4c8' stroke-width='2' opacity='.35'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Young+Serif&display=swap" rel="stylesheet">
@@ -51,13 +51,67 @@
 
   <main id="inicio">
     <section class="hero">
-      <div class="ripples" aria-hidden="true">
-        <svg viewBox="0 0 600 600" focusable="false">
-          <circle class="r r5" cx="300" cy="300" r="285"/>
-          <circle class="r r4" cx="300" cy="300" r="225"/>
-          <circle class="r r3" cx="300" cy="300" r="165"/>
-          <circle class="r r2" cx="300" cy="300" r="105"/>
-          <circle class="r r1" cx="300" cy="300" r="48"/>
+      <div class="candle" aria-hidden="true">
+        <svg viewBox="0 0 360 560" focusable="false">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="#ffcf7a" stop-opacity=".6"/>
+              <stop offset=".5" stop-color="#e8883a" stop-opacity=".18"/>
+              <stop offset="1" stop-color="#e8883a" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="wax" x1="0" x2="1">
+              <stop offset="0" stop-color="#d9c5a0"/>
+              <stop offset=".45" stop-color="#f6ead0"/>
+              <stop offset="1" stop-color="#c9b28a"/>
+            </linearGradient>
+            <linearGradient id="fl" x1="0" y1="1" x2="0" y2="0">
+              <stop offset="0" stop-color="#ffd98a"/>
+              <stop offset=".6" stop-color="#ff9d3c"/>
+              <stop offset="1" stop-color="#e2562f"/>
+            </linearGradient>
+          </defs>
+          <circle class="glow" cx="180" cy="215" r="170" fill="url(#glow)"/>
+          <g class="rays">
+          <line x1="264.0" y1="205.0" x2="370.0" y2="205.0"/>
+          <line x1="262.4" y1="221.4" x2="317.3" y2="232.3"/>
+          <line x1="257.6" y1="237.1" x2="355.5" y2="277.7"/>
+          <line x1="249.8" y1="251.7" x2="296.4" y2="282.8"/>
+          <line x1="239.4" y1="264.4" x2="314.4" y2="339.4"/>
+          <line x1="226.7" y1="274.8" x2="257.8" y2="321.4"/>
+          <line x1="212.1" y1="282.6" x2="252.7" y2="380.5"/>
+          <line x1="196.4" y1="287.4" x2="207.3" y2="342.3"/>
+          <line x1="180.0" y1="289.0" x2="180.0" y2="395.0"/>
+          <line x1="163.6" y1="287.4" x2="152.7" y2="342.3"/>
+          <line x1="147.9" y1="282.6" x2="107.3" y2="380.5"/>
+          <line x1="133.3" y1="274.8" x2="102.2" y2="321.4"/>
+          <line x1="120.6" y1="264.4" x2="45.6" y2="339.4"/>
+          <line x1="110.2" y1="251.7" x2="63.6" y2="282.8"/>
+          <line x1="102.4" y1="237.1" x2="4.5" y2="277.7"/>
+          <line x1="97.6" y1="221.4" x2="42.7" y2="232.3"/>
+          <line x1="96.0" y1="205.0" x2="-10.0" y2="205.0"/>
+          <line x1="97.6" y1="188.6" x2="42.7" y2="177.7"/>
+          <line x1="102.4" y1="172.9" x2="4.5" y2="132.3"/>
+          <line x1="110.2" y1="158.3" x2="63.6" y2="127.2"/>
+          <line x1="120.6" y1="145.6" x2="45.6" y2="70.6"/>
+          <line x1="133.3" y1="135.2" x2="102.2" y2="88.6"/>
+          <line x1="147.9" y1="127.4" x2="107.3" y2="29.5"/>
+          <line x1="163.6" y1="122.6" x2="152.7" y2="67.7"/>
+          <line x1="180.0" y1="121.0" x2="180.0" y2="15.0"/>
+          <line x1="196.4" y1="122.6" x2="207.3" y2="67.7"/>
+          <line x1="212.1" y1="127.4" x2="252.7" y2="29.5"/>
+          <line x1="226.7" y1="135.2" x2="257.8" y2="88.6"/>
+          <line x1="239.4" y1="145.6" x2="314.4" y2="70.6"/>
+          <line x1="249.8" y1="158.3" x2="296.4" y2="127.2"/>
+          <line x1="257.6" y1="172.9" x2="355.5" y2="132.3"/>
+          <line x1="262.4" y1="188.6" x2="317.3" y2="177.7"/>
+          </g>
+          <path class="inf" d="M180 112 C198 86 226 86 226 112 C226 138 198 138 180 112 C162 86 134 86 134 112 C134 138 162 138 180 112 Z"/>
+          <rect x="150" y="262" width="60" height="256" rx="7" fill="url(#wax)"/>
+          <path d="M150 270 C150 258 210 258 210 270 L210 276 C196 284 190 278 182 292 C176 302 166 286 150 290 Z" fill="#f6ead0"/>
+          <line x1="180" y1="262" x2="180" y2="246" class="wick"/>
+          <path class="flame" d="M180 168 C196 192 207 207 207 227 C207 245 195 255 180 255 C165 255 153 245 153 227 C153 207 164 192 180 168 Z" fill="url(#fl)"/>
+          <path class="flame-in" d="M180 205 C187 218 192 226 192 236 C192 246 187 252 180 252 C173 252 168 246 168 236 C168 226 173 218 180 205 Z" fill="#fff1c9"/>
+          <ellipse cx="180" cy="522" rx="78" ry="12" class="plate"/>
         </svg>
       </div>
       <div class="hero-copy">
@@ -84,10 +138,7 @@
 
       <div class="spread">
         <article class="card card-feature">
-          <svg class="glyph" viewBox="0 0 80 80" aria-hidden="true" focusable="false">
-            <path d="M52 14a28 28 0 1 0 14 40A22 22 0 0 1 52 14z"/>
-            <circle cx="30" cy="40" r="3" class="fill"/>
-          </svg>
+          <svg class="glyph" viewBox="0 0 80 80" aria-hidden="true" focusable="false"><path class="m" d="M52 14a28 28 0 1 0 14 40A22 22 0 0 1 52 14z"/><circle class="s" cx="30" cy="40" r="3"/></svg>
           <h3>Sesión de 1 hora</h3>
           <p class="price">$25.000</p>
           <p class="desc">Una hora para ver tu situación con calma y en profundidad.</p>
@@ -95,9 +146,7 @@
         </article>
 
         <article class="card">
-          <svg class="glyph" viewBox="0 0 80 80" aria-hidden="true" focusable="false">
-            <circle cx="40" cy="40" r="10"/>
-          </svg>
+          <svg class="glyph" viewBox="0 0 80 80" aria-hidden="true" focusable="false"><path class="f" transform="translate(0 2) scale(1)" d="M40 6 C50 22 57 33 57 45 C57 57 49 65 40 65 C31 65 23 57 23 45 C23 33 30 22 40 6 Z"/></svg>
           <h3>1 pregunta</h3>
           <p class="price">$5.000</p>
           <p class="desc">Respuesta clara y enfocada sobre una situación puntual.</p>
@@ -105,10 +154,7 @@
         </article>
 
         <article class="card">
-          <svg class="glyph" viewBox="0 0 80 80" aria-hidden="true" focusable="false">
-            <circle cx="40" cy="40" r="10"/>
-            <circle cx="40" cy="40" r="22"/>
-          </svg>
+          <svg class="glyph" viewBox="0 0 80 80" aria-hidden="true" focusable="false"><path class="f" transform="translate(-9 12) scale(0.8)" d="M40 6 C50 22 57 33 57 45 C57 57 49 65 40 65 C31 65 23 57 23 45 C23 33 30 22 40 6 Z"/><path class="f" transform="translate(29 12) scale(0.8)" d="M40 6 C50 22 57 33 57 45 C57 57 49 65 40 65 C31 65 23 57 23 45 C23 33 30 22 40 6 Z"/></svg>
           <h3>2 preguntas</h3>
           <p class="price">$8.000</p>
           <p class="desc">Mayor profundidad para entender caminos y energías.</p>
@@ -116,11 +162,7 @@
         </article>
 
         <article class="card">
-          <svg class="glyph" viewBox="0 0 80 80" aria-hidden="true" focusable="false">
-            <circle cx="40" cy="40" r="10"/>
-            <circle cx="40" cy="40" r="22"/>
-            <circle cx="40" cy="40" r="34"/>
-          </svg>
+          <svg class="glyph" viewBox="0 0 80 80" aria-hidden="true" focusable="false"><path class="f" transform="translate(-12 22) scale(0.62)" d="M40 6 C50 22 57 33 57 45 C57 57 49 65 40 65 C31 65 23 57 23 45 C23 33 30 22 40 6 Z"/><path class="f" transform="translate(15 6) scale(0.7)" d="M40 6 C50 22 57 33 57 45 C57 57 49 65 40 65 C31 65 23 57 23 45 C23 33 30 22 40 6 Z"/><path class="f" transform="translate(42 22) scale(0.62)" d="M40 6 C50 22 57 33 57 45 C57 57 49 65 40 65 C31 65 23 57 23 45 C23 33 30 22 40 6 Z"/></svg>
           <h3>3 preguntas</h3>
           <p class="price">$12.000</p>
           <p class="desc">Lectura más completa para varias áreas de tu vida.</p>
@@ -176,6 +218,14 @@
         <h2>Lo que dicen quienes ya se leyeron</h2>
       </div>
       <div class="quotes" id="quotes"></div>
+    </section>
+
+    <section id="tiradas" class="section" hidden>
+      <div class="section-head">
+        <h2>Mis tiradas</h2>
+        <p>Cada lectura llega con fotos de la tirada y audios explicando cada carta.</p>
+      </div>
+      <div class="gallery" id="gallery"></div>
     </section>
 
     <section id="preguntas" class="section">
