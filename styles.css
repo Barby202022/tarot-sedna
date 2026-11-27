@@ -143,7 +143,7 @@ a { color: inherit; }
 /* About */
 .about { display: grid; grid-template-columns: 1fr; gap: 40px; }
 .about:has(.about-photo:not([hidden])) { grid-template-columns: minmax(220px, 340px) 1fr; align-items: start; }
-.about-photo { aspect-ratio: 3/4; border-radius: 18px; background-size: cover; background-position: center; }
+.about-photo { display: block; width: 100%; max-width: 340px; height: auto; border-radius: 16px; }
 .about h2 { font-size: clamp(1.9rem, 4.4vw, 2.9rem); margin-bottom: 22px; }
 .about p { max-width: 62ch; color: #d4d0c5; }
 @media (max-width: 720px) { .about:has(.about-photo:not([hidden])) { grid-template-columns: 1fr; } }
