@@ -180,9 +180,11 @@ a { color: inherit; }
 .foot { text-align: center; padding: 32px var(--gutter); color: var(--muted); font-size: .92rem; border-top: 1px solid var(--line); }
 .foot p { margin: 0; }
 
-@media (max-width: 640px) {
-  .top nav a:not(.btn) { display: none; }
+@media (max-width: 800px) {
   .candle { position: relative; right: auto; top: auto; transform: none; width: 150px; margin: 36px 0 0 auto; }
   .hero { padding-bottom: 40px; }
+}
+@media (max-width: 640px) {
+  .top nav a:not(.btn) { display: none; }
   .card { min-height: 0; }
 }
